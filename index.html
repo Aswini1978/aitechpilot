@@ -1,71 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI Tools and Digital Tips</title>
-  <meta name="description" content="Explore AI tools, digital tips, learning resources, practical guides, and online productivity.">
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f5f7fb;
-      color: #243047;
-      line-height: 1.7;
-    }
-    header {
-      background: #173b70;
-      color: white;
-      padding: 35px 20px;
-      text-align: center;
-    }
-    main {
-      max-width: 900px;
-      margin: 30px auto;
-      padding: 20px;
-    }
-    section {
-      background: white;
-      padding: 22px;
-      margin-bottom: 20px;
-      border-radius: 12px;
-    }
-    h2 { color: #173b70; }
-    footer {
-      text-align: center;
-      padding: 20px;
-      background: #173b70;
-      color: white;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore AI tools, digital tips, technology learning, productivity guides and useful learning resources.">
+<title>AI Tools and Digital Tips</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;line-height:1.6;color:#263445;background:#f7f9fc}
+header{background:#fff;padding:22px 6%;border-bottom:1px solid #e5eaf0}
+header h1{color:#1765c1;font-size:27px}
+header p{color:#64748b;font-size:14px}
+nav{background:#1558a6;padding:13px 6%;display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+.hero{text-align:center;padding:65px 20px;background:#eaf3ff}
+.hero h2{font-size:32px;color:#174f91;margin-bottom:12px}
+.hero p{max-width:650px;margin:auto;color:#52647a}
+.container{max-width:1100px;margin:40px auto;padding:0 20px}
+.container h2{margin-bottom:22px;color:#174f91}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:25px;border-radius:12px;border:1px solid #e5eaf0}
+.card h3{color:#1765c1;margin-bottom:10px}
+.card p{font-size:14px;color:#64748b}
+.card a{display:inline-block;margin-top:14px;color:#1765c1;text-decoration:none;font-weight:bold}
+.about{background:white;padding:28px;border-radius:12px;margin-top:35px}
+footer{text-align:center;background:#173d68;color:white;padding:25px;margin-top:45px}
+footer a{color:white;margin:0 8px}
+@media(max-width:600px){
+.hero h2{font-size:25px}
+header h1{font-size:22px}
+nav{gap:14px}
+}
+</style>
 </head>
 <body>
-  <header>
-    <h1>AI Tools and Digital Tips</h1>
-    <p>Learn, Explore and Grow with Digital Technology</p>
-  </header>
-  <main>
-    <section>
-      <h2>Welcome to aitechpilot</h2>
-      <p>A useful website for AI tools, digital tips, learning resources, practical guides, and online productivity.</p>
-    </section>
-    <section>
-      <h2>About</h2>
-      <p>aitechpilot provides practical information about AI tools, digital technology, online productivity, and useful learning resources.</p>
-    </section>
-    <section>
-      <h2>What You Can Find</h2>
-      <ul>
-        <li>AI tools and practical guides</li>
-        <li>Digital tips and tutorials</li>
-        <li>Learning resources</li>
-        <li>Productivity ideas</li>
-        <li>Useful online resources</li>
-      </ul>
-    </section>
-  </main>
-  <footer>
-    <p>© 2026 aitechpilot. All rights reserved.</p>
-  </footer>
+
+<header>
+<h1>AI Tools and Digital Tips</h1>
+<p>Learn, Explore and Grow with Digital Technology</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="#ai-tools">AI Tools</a>
+<a href="#digital-tips">Digital Tips</a>
+<a href="#technology">Technology Learning</a>
+<a href="#productivity">Productivity Guides</a>
+<a href="#resources">Learning Resources</a>
+</nav>
+
+<section class="hero">
+<h2>Welcome to AI Tools and Digital Tips</h2>
+<p>Discover useful AI tools, learn modern technology, explore digital resources and improve your everyday productivity.</p>
+</section>
+
+<main class="container">
+<h2>Explore Our Main Categories</h2>
+
+<div class="grid">
+<section class="card" id="ai-tools">
+<h3>AI Tools</h3>
+<p>Discover artificial intelligence tools, practical applications and useful AI resources.</p>
+<a href="#ai-tools">Explore More →</a>
+</section>
+
+<section class="card" id="digital-tips">
+<h3>Digital Tips</h3>
+<p>Learn practical digital skills, internet tips and online safety guidelines.</p>
+<a href="#digital-tips">Explore More →</a>
+</section>
+
+<section class="card" id="technology">
+<h3>Technology Learning</h3>
+<p>Learn Python, programming, artificial intelligence and modern technology.</p>
+<a href="#technology">Explore More →</a>
+</section>
+
+<section class="card" id="productivity">
+<h3>Productivity Guides</h3>
+<p>Explore smarter workflows, useful online tools and productivity techniques.</p>
+<a href="#productivity">Explore More →</a>
+</section>
+
+<section class="card" id="resources">
+<h3>Learning Resources</h3>
+<p>Find educational guides, tutorials and helpful learning materials.</p>
+<a href="#resources">Explore More →</a>
+</section>
+</div>
+
+<section class="about">
+<h2>About This Website</h2>
+<p>AI Tools and Digital Tips is an educational platform dedicated to helping people understand artificial intelligence, digital technology and practical online resources.</p>
+</section>
+</main>
+
+<footer>
+<p>© 2026 AI Tools and Digital Tips</p>
+<p>Learn, Explore and Grow with Digital Technology</p>
+</footer>
+
 </body>
 </html>
