@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script src='//libtl.com/sdk.js' data-zone='12478980' data-sdk='show_12478980'></script>
+<script src="//libtl.com/sdk.js" data-zone="12478980" data-sdk="show_12478980"></script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Explore AI tools, digital tips, technology learning, productivity guides and useful learning resources.">
@@ -16,7 +17,11 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="AI Tools and Digital Tips">
 <meta name="twitter:description" content="Explore AI tools, digital tips, technology learning, productivity guides and useful learning resources.">
+
 <title>AI Tools and Digital Tips</title>
+
+<meta name="google-site-verification" content="3gp5KncTgxc9WbFDt7vI1J1alNQX3qeMZMZtm2pBQ7A">
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Arial,sans-serif;line-height:1.6;color:#263445;background:#f7f9fc}
@@ -38,21 +43,37 @@ nav a{color:white;text-decoration:none;font-size:14px}
 .about{background:white;padding:28px;border-radius:12px;margin-top:35px}
 footer{text-align:center;background:#173d68;color:white;padding:25px;margin-top:45px}
 footer a{color:white;margin:0 8px}
+
+.ad-button{
+background:#1765c1;
+color:white;
+border:0;
+padding:13px 25px;
+border-radius:8px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+margin-top:22px;
+}
+.ad-button:disabled{
+opacity:0.6;
+cursor:wait;
+}
+
 @media(max-width:600px){
 .hero h2{font-size:25px}
 header h1{font-size:22px}
 nav{gap:14px}
 }
 </style>
-<meta name="google-site-verification" content="3gp5KncTgxc9WbFDt7vI1J1alNQX3qeMZMZtm2pBQ7A" />
 </head>
+
 <body>
 
 <header>
 <h1>AI Tools and Digital Tips</h1>
 <p>Learn, Explore and Grow with Digital Technology</p>
 </header>
-
 
 <nav>
 <a href="index.html">Home</a>
@@ -63,16 +84,21 @@ nav{gap:14px}
 <a href="learning-resources.html">Learning Resources</a>
 </nav>
 
-
 <section class="hero">
 <h2>Welcome to AI Tools and Digital Tips</h2>
 <p>Discover useful AI tools, learn modern technology, explore digital resources and improve your everyday productivity.</p>
+
+<button class="ad-button" id="watchAdBtn" type="button">
+Watch an Ad
+</button>
 </section>
 
 <main class="container">
+
 <h2>Explore Our Main Categories</h2>
 
 <div class="grid">
+
 <section class="card" id="ai-tools">
 <h3>AI Tools</h3>
 <p>Discover artificial intelligence tools, practical applications and useful AI resources.</p>
@@ -102,30 +128,55 @@ nav{gap:14px}
 <p>Find educational guides, tutorials and helpful learning materials.</p>
 <a href="#resources">Explore More →</a>
 </section>
+
 </div>
 
 <section class="about">
 <h2>About This Website</h2>
 <p>AI Tools and Digital Tips is an educational platform dedicated to helping people understand artificial intelligence, digital technology and practical online resources.</p>
 </section>
+
 </main>
 
-
 <footer>
-  <h3>AI Tools and Digital Tips</h3>
-  <p>Learn, Explore and Grow with Digital Technology</p>
+<h3>AI Tools and Digital Tips</h3>
+<p>Learn, Explore and Grow with Digital Technology</p>
 
-  <nav>
-    <a href="index.html">Home</a> |
-    <a href="about.html">About Us</a> |
-    <a href="contact.html">Contact Us</a> |
-    <a href="privacy-policy.html">Privacy Policy</a> |
-    <a href="terms-and-conditions.html">Terms and Conditions</a>
-  </nav>
+<nav>
+<a href="index.html">Home</a> |
+<a href="about.html">About Us</a> |
+<a href="contact.html">Contact Us</a> |
+<a href="privacy-policy.html">Privacy Policy</a> |
+<a href="terms-and-conditions.html">Terms and Conditions</a>
+</nav>
 
-  <p>© 2026 AI Tools and Digital Tips. All rights reserved.</p>
+<p>© 2026 AI Tools and Digital Tips. All rights reserved.</p>
 </footer>
 
+<script>
+const watchAdBtn = document.getElementById("watchAdBtn");
+
+watchAdBtn.addEventListener("click", async function () {
+
+    if (typeof window.show_12478980 !== "function") {
+        alert("Advertisement is not ready. Please try again later.");
+        return;
+    }
+
+    watchAdBtn.disabled = true;
+
+    try {
+        await window.show_12478980();
+        alert("Thank you for watching the advertisement!");
+    } catch (error) {
+        console.error("Advertisement error:", error);
+        alert("The advertisement could not be shown. Please try again later.");
+    } finally {
+        watchAdBtn.disabled = false;
+    }
+
+});
+</script>
 
 </body>
 </html>
