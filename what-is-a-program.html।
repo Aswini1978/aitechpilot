@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>What Is a Program? A Beginner’s Guide to Computer Programs</title>
+
+  <meta name="description" content="Learn what a computer program is, how it works, its main types, and the programming languages used to create software.">
+
+  <meta name="keywords" content="what is a program, computer programs, programming, programming languages, computer basics">
+
+  <meta name="author" content="Aswini Kumar Roy">
+
+  <link rel="canonical" href="https://aswini1978.github.io/aitechpilot/what-is-a-program.html">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.8;
+      color: #333;
+      background: #f7f9fc;
+    }
+
+    header {
+      background: #ffffff;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    header h2 {
+      color: #1769aa;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 30px;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    h1 {
+      color: #183153;
+      line-height: 1.4;
+    }
+
+    h2 {
+      color: #1769aa;
+      margin-top: 30px;
+    }
+
+    h3 {
+      color: #34495e;
+      margin-top: 22px;
+    }
+
+    p, li {
+      font-size: 16px;
+    }
+
+    ul, ol {
+      padding-left: 25px;
+    }
+
+    a {
+      color: #1769aa;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .category {
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #ffffff;
+      border-top: 1px solid #ddd;
+      color: #666;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 15px;
+        padding: 20px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      p, li {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>AI Tools and Digital Tips</h2>
+</header>
+
+<main class="container">
+
+  <div class="category">
+    <a href="index.html">Home</a> /
+    <a href="technology-learning.html">Technology Learning</a> /
+    Computer Programming
+  </div>
+
+  <h1>What Is a Program? A Beginner’s Guide to Computer Programs</h1>
+
+  <h2>Introduction</h2>
+
+  <p>
+    A computer program is a set of instructions that tells a computer what to do and how to perform specific tasks. These instructions are written using programming languages such as Python, Java, C++, and JavaScript.
+  </p>
+
+  <p>
+    Computer programs are an essential part of modern technology. They enable computers, smartphones, websites, and digital applications to perform a wide range of activities.
+  </p>
+
+  <h2>What Is a Computer Program?</h2>
+
+  <p>
+    A computer program is a collection of instructions created by a programmer to solve a problem or complete a specific task.
+  </p>
+
+  <p>
+    For example, when you use a calculator application to perform a mathematical calculation, the program processes your input and displays the result.
+  </p>
+
+  <p>
+    Similarly, web browsers, mobile applications, video games, and operating systems rely on computer programs to function properly.
+  </p>
+
+  <h2>How Does a Program Work?</h2>
+
+  <p>
+    A computer program works by following a sequence of instructions written by a programmer.
+  </p>
+
+  <p>The basic process includes three main steps:</p>
+
+  <ol>
+    <li><strong>Input:</strong> The program receives information from the user or another source.</li>
+    <li><strong>Processing:</strong> The computer processes the information according to the program's instructions.</li>
+    <li><strong>Output:</strong> The program produces a result or performs a specific action.</li>
+  </ol>
+
+  <p>
+    For example, a calculator program receives two numbers, performs a mathematical operation, and displays the answer.
+  </p>
+
+  <h2>Types of Computer Programs</h2>
+
+  <p>
+    Computer programs are designed for different purposes. Some common types include:
+  </p>
+
+  <h3>1. System Programs</h3>
+
+  <p>
+    System programs manage computer hardware and provide essential services that allow other software to operate.
+  </p>
+
+  <p>
+    Examples include operating systems such as Windows, Linux, and macOS.
+  </p>
+
+  <h3>2. Application Programs</h3>
+
+  <p>
+    Application programs help users perform everyday tasks, such as writing documents, browsing the internet, editing images, and communicating online.
+  </p>
+
+  <p>
+    Examples include Microsoft Word, Google Chrome, and WhatsApp.
+  </p>
+
+  <h3>3. Utility Programs</h3>
+
+  <p>
+    Utility programs help maintain, protect, and improve computer performance.
+  </p>
+
+  <p>
+    Examples include antivirus software, backup tools, and disk management utilities.
+  </p>
+
+  <h3>4. Programming Software</h3>
+
+  <p>
+    Programming software provides tools that developers use to write, test, debug, and maintain computer programs.
+  </p>
+
+  <p>
+    Examples include Visual Studio Code, Python IDLE, and other code editors.
+  </p>
+
+  <h2>Programming Languages Used to Create Programs</h2>
+
+  <p>
+    Programmers use different programming languages to develop computer programs. Each language has its own features and applications.
+  </p>
+
+  <p>Some popular programming languages include:</p>
+
+  <ul>
+    <li><strong>Python:</strong> Used in artificial intelligence, data analysis, automation, and web development.</li>
+    <li><strong>Java:</strong> Used in enterprise software and Android application development.</li>
+    <li><strong>C++:</strong> Used in system software, game development, and performance-intensive applications.</li>
+    <li><strong>JavaScript:</strong> Used to create interactive websites and web applications.</li>
+    <li><strong>C:</strong> Commonly used in operating systems and embedded software.</li>
+  </ul>
+
+  <p>
+    Choosing a programming language depends on the type of program a developer wants to create.
+  </p>
+
+  <h2>Why Are Computer Programs Important?</h2>
+
+  <p>
+    Computer programs play an important role in everyday life and modern industries.
+  </p>
+
+  <p>Some major benefits include:</p>
+
+  <ul>
+    <li>Automating repetitive tasks.</li>
+    <li>Solving complex problems.</li>
+    <li>Managing and processing information.</li>
+    <li>Supporting business operations.</li>
+    <li>Improving communication and productivity.</li>
+    <li>Powering websites and mobile applications.</li>
+    <li>Supporting artificial intelligence and modern technologies.</li>
+  </ul>
+
+  <p>
+    Without computer programs, many of the digital services we use every day would not be possible.
+  </p>
+
+  <h2>Difference Between a Program and Programming</h2>
+
+  <p>
+    Although the terms are closely related, a program and programming have different meanings.
+  </p>
+
+  <p>
+    A <strong>program</strong> is a set of instructions that a computer follows to perform a particular task.
+  </p>
+
+  <p>
+    <strong>Programming</strong> is the process of designing, writing, testing, debugging, and maintaining those instructions.
+  </p>
+
+  <p>
+    In simple terms, programming is the process, while a program is the result.
+  </p>
+
+  <h2>Conclusion</h2>
+
+  <p>
+    A computer program is a fundamental part of modern computing. It provides instructions that enable computers and digital devices to perform useful tasks efficiently.
+  </p>
+
+  <p>
+    Understanding what a program is helps beginners build a strong foundation in computer science and programming.
+  </p>
+
+  <p>
+    Learning programming languages such as Python, Java, and JavaScript is a practical way to start creating computer programs and exploring the world of technology.
+  </p>
+
+  <hr>
+
+  <p>
+    <a href="technology-learning.html">← Back to Technology Learning</a>
+  </p>
+
+</main>
+
+<footer>
+  <p>© 2026 AI Tools and Digital Tips. All Rights Reserved.</p>
+  <p>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="contact.html">Contact</a> |
+    <a href="privacy-policy.html">Privacy Policy</a>
+  </p>
+</footer>
+
+</body>
+</html>
